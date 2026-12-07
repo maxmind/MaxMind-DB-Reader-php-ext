@@ -1054,7 +1054,7 @@ jobs:
       # only the phar crosses over, so the image below stays exactly as bare as
       # it was.
       - name: Setup mise
-        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           install: false
           # This action caches its tool directory by default, and a workflow
